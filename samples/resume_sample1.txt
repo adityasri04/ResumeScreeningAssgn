@@ -1,0 +1,54 @@
+JOHN DOE
+Senior Backend Developer
+
+Email: john.doe@email.com
+Phone: (555) 123-4567
+Location: San Francisco, CA
+
+PROFESSIONAL SUMMARY
+Experienced backend developer with 8 years of expertise in building scalable web applications. 
+Strong background in Node.js, Python, and cloud architecture. Led multiple teams and delivered 
+high-performance systems serving millions of users.
+
+EDUCATION
+Bachelor of Science in Computer Science
+State University of New York (SUNY) at Buffalo
+Graduated: May 2015
+GPA: 3.8/4.0
+
+WORK EXPERIENCE
+
+Senior Backend Developer | TechCorp Inc. | San Francisco, CA
+June 2019 - Present
+- Architected and developed microservices using Node.js and Express.js
+- Designed and implemented RESTful APIs serving 10M+ requests daily
+- Led a team of 5 backend developers
+- Implemented PostgreSQL databases with optimized queries
+- Deployed applications on AWS using Docker and Kubernetes
+- Reduced API response time by 40% through optimization
+
+Backend Developer | StartupXYZ | San Francisco, CA
+July 2016 - May 2019
+- Developed backend services using Python and Django
+- Built real-time features using WebSockets
+- Integrated third-party APIs (Stripe, Twilio)
+- Managed MongoDB databases
+- Implemented caching strategies using Redis
+
+Junior Developer | WebSolutions | New York, NY
+June 2015 - June 2016
+- Developed REST APIs using Node.js
+- Worked with MySQL databases
+- Participated in code reviews and agile processes
+
+TECHNICAL SKILLS
+Programming Languages: JavaScript, TypeScript, Python, Java
+Backend Frameworks: Node.js, Express.js, Django, Flask
+Databases: PostgreSQL, MySQL, MongoDB, Redis
+Cloud & DevOps: AWS, Docker, Kubernetes, CI/CD
+Tools: Git, JIRA, Postman, Swagger
+
+CERTIFICATIONS
+AWS Certified Solutions Architect - Associate (2020)
+MongoDB Certified Developer (2019)
+

@@ -1,0 +1,53 @@
+JANE SMITH
+Full Stack Developer
+
+Email: jane.smith@email.com
+Phone: (555) 987-6543
+Location: Austin, TX
+
+PROFESSIONAL SUMMARY
+Full stack developer with 5 years of experience in React, Node.js, and modern web technologies. 
+Passionate about creating user-friendly applications and clean code. Experience with both 
+frontend and backend development.
+
+EDUCATION
+Master of Science in Software Engineering
+University of Texas at Austin
+Graduated: May 2018
+GPA: 3.9/4.0
+
+Bachelor of Science in Computer Science
+Texas State University
+Graduated: May 2016
+GPA: 3.7/4.0
+
+WORK EXPERIENCE
+
+Full Stack Developer | Digital Innovations | Austin, TX
+March 2020 - Present
+- Developed React applications with TypeScript and Redux
+- Built Node.js backend services with Express
+- Designed and implemented PostgreSQL database schemas
+- Collaborated with cross-functional teams using Agile methodology
+- Implemented authentication using JWT tokens
+- Deployed applications on AWS EC2
+
+Frontend Developer | WebApps Co. | Austin, TX
+August 2018 - February 2020
+- Developed responsive web applications using React
+- Worked with REST APIs and GraphQL
+- Implemented UI components using Material-UI
+- Optimized application performance and load times
+
+TECHNICAL SKILLS
+Frontend: React, TypeScript, Redux, HTML5, CSS3, JavaScript
+Backend: Node.js, Express.js, REST APIs, GraphQL
+Databases: PostgreSQL, MongoDB
+Tools: Git, Webpack, Jest, ESLint
+Cloud: AWS (EC2, S3), Heroku
+
+PROJECTS
+E-Commerce Platform: Built full-stack e-commerce application with React and Node.js
+Task Management App: Developed collaborative task management tool with real-time updates
+Portfolio Website: Created personal portfolio using React and CSS animations
+

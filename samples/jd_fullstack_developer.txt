@@ -1,0 +1,50 @@
+JOB DESCRIPTION
+Full Stack Developer
+
+COMPANY
+Innovation Labs
+
+LOCATION
+Austin, TX (Hybrid)
+
+ABOUT THE ROLE
+We are looking for a talented Full Stack Developer to join our dynamic team. You will work 
+on both frontend and backend development, building modern web applications that provide 
+excellent user experiences.
+
+RESPONSIBILITIES
+- Develop responsive web applications using React and TypeScript
+- Build and maintain backend services using Node.js and Express
+- Design and implement database schemas (PostgreSQL)
+- Collaborate with designers and product managers
+- Write unit and integration tests
+- Deploy applications to cloud platforms
+- Participate in agile development processes
+- Code review and knowledge sharing
+
+REQUIREMENTS
+- Bachelor's degree in Computer Science, Software Engineering, or related field
+- 3+ years of full stack development experience
+- Strong proficiency in React and JavaScript/TypeScript
+- Experience with Node.js and Express.js
+- Knowledge of PostgreSQL or similar databases
+- Understanding of RESTful API design
+- Experience with Git and version control
+- Strong problem-solving skills
+- Good communication skills
+
+PREFERRED QUALIFICATIONS
+- Experience with Redux or state management libraries
+- Knowledge of GraphQL
+- Experience with AWS or other cloud platforms
+- Familiarity with testing frameworks (Jest, Mocha)
+- Experience with CI/CD pipelines
+- Master's degree in related field
+
+BENEFITS
+- Competitive compensation package
+- Health and dental insurance
+- Flexible PTO
+- Remote work flexibility
+- Learning and development budget
+
